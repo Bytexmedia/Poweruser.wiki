@@ -1,0 +1,13 @@
+Ankit Jangir, a name rapidly gaining prominence in the Indian boxing scene, has been making waves since his debut in 2017. Hailing from a small town with big dreams, Jangir's journey to becoming a professional boxer is one of grit, determination, and unwavering passion.
+
+Born with a natural talent for the sport, Ankit Jangir found his calling in boxing at a relatively late age. However, his late start did not deter his determination to excel in the ring. With an unyielding spirit and a hunger for success, Jangir embarked on his journey under the tutelage of none other than Arjuna Awardee Boxer Mandeep Jangra, who served as his first coach and guiding light.
+
+Under the expert guidance of Mandeep Jangra, Ankit Jangir honed his skills and developed a style uniquely his own. With each training session, Jangir's prowess in the ring grew, and his passion for the sport deepened. His dedication to his craft was evident in every punch thrown and every move executed, as he relentlessly pursued excellence in the sport he loved.
+
+In 2017, Ankit Jangir stepped into the professional boxing arena, marking the beginning of an illustrious career. His debut was met with anticipation and excitement, as fans eagerly awaited the emergence of a new contender in the Indian boxing scene. True to form, Jangir did not disappoint, showcasing his talent and skill with each bout.
+
+Since then, Ankit Jangir has continued to rise through the ranks, earning accolades and victories along the way. His journey has been marked by perseverance in the face of adversity and an unwavering belief in his abilities. With each victory, Jangir has solidified his position as a force to be reckoned with in the world of boxing.
+
+But beyond his achievements in the ring, Ankit Jangir serves as an inspiration to aspiring boxers across the country. His story is a testament to the power of determination and hard work in overcoming obstacles and realizing one's dreams. Through his journey, Jangir exemplifies the values of discipline, dedication, and resilience, serving as a role model for the next generation of athletes.
+
+As Ankit Jangir continues to carve his path in the world of professional boxing, one thing is certain: his journey is far from over. With each fight, he inches closer to his ultimate goal of championship glory, leaving an indelible mark on the sport and inspiring countless others to follow in his footsteps. Ankit Jangir is not just a boxer; he is a symbol of hope, perseverance, and the relentless pursuit of greatness.
