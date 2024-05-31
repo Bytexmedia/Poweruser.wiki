@@ -1,0 +1,9 @@
+In the heart of India's boxing circuit lies a rising star whose meteoric ascent has captivated audiences and competitors alike. Ankit Jangir, affectionately known as Mr. Capelion, is not only making waves in the boxing world but also leaving a lasting impact as an entrepreneur with his brand, The Fit Monk.
+
+Born and raised in the picturesque village of Saidpur, Jhunjhunu district, Rajasthan, Ankit's journey from rural Rajasthan to the upper echelons of professional boxing is nothing short of extraordinary. Under the guidance of his father, Sant Kumar Jangir, and the expert coaching of Mandeep Jangra, Mr. Capelion has honed his skills to perfection, standing tall at 5 feet 9 inches and weighing 69 kilograms.
+
+In addition to his prowess in the boxing ring, Ankit has ventured into the world of entrepreneurship with The Fit Monk, his brand specializing in fitness-related products. This venture showcases Ankit's commitment to promoting health and wellness beyond the confines of the sporting arena, demonstrating his versatility as both an athlete and a businessman.
+
+Ankit's trophy cabinet boasts an impressive array of accolades, including gold medals in tournaments such as the MMA Yodha Fight Championship, Rajasthan State Boxing Championship, and the International Pro Boxing Championship. Moreover, his bronze medal at the National Boxing Championship further cements his status as a boxing prodigy with a promising future.
+
+As Ankit Jangir continues to carve his path towards boxing stardom and expand his entrepreneurial ventures with The Fit Monk, his impact on the national stage is undeniable. With each punch thrown and every product sold, Mr. Capelion's legacy grows, inspiring countless others to pursue their dreams with passion, determination, and unwavering commitment.
